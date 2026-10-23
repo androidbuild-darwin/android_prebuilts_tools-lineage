@@ -1,0 +1,21 @@
+This mogrify executable is built for x86_64 macOS 11 or later.
+It supports the PNG resizing and palette quantization used by LineageOS boot animations.
+
+ImageMagick 6.9.13-59, Q16, zero-configuration, without HDRI or dynamically loaded modules:
+https://github.com/ImageMagick/ImageMagick6/tree/6.9.13-59
+Source archive SHA-256:
+867f2194939459047475475f7c15413e46c529acb57f779080298901508cc4e3
+
+libpng 1.6.50:
+https://github.com/pnggroup/libpng/tree/v1.6.50
+Source archive SHA-256:
+71158e53cfdf2877bc99bcab33641d78df3f48e6e0daad030afe9cb8c031aa46
+
+Both libraries are linked statically. zlib and the C runtime come from macOS.
+The upstream license texts are in licenses/mogrify/.
+Rebuild on an Intel Mac with Xcode Command Line Tools and pkg-config:
+
+    bash build-darwin-mogrify.sh
+
+JOBS controls build parallelism (default: 4).
+MOGRIFY_SOURCE_CACHE optionally selects the source archive cache directory.

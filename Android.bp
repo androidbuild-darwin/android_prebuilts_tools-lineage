@@ -11,6 +11,9 @@ prebuilt_build_tool {
         },
     },
     target: {
+        darwin: {
+            src: "darwin-x86/bin/mogrify",
+        },
         linux: {
             src: "linux-x86/bin/mogrify",
         },
